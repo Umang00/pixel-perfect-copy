@@ -1,4 +1,5 @@
 import SlideLayout from "../SlideLayout";
+import heroImg from "@/assets/hero-datacenter-dusk.jpg";
 import gridImg from "@/assets/grid-infrastructure.jpg";
 import windImg from "@/assets/wind-farm-golden.jpg";
 import batteryImg from "@/assets/battery-storage.jpg";
