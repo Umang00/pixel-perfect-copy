@@ -5,6 +5,7 @@ import ancillaryImg from "@/assets/bm-ancillary-services.jpg";
 import faasImg from "@/assets/bm-faas-service.jpg";
 import windPartnerImg from "@/assets/bm-wind-partnership.jpg";
 import aiImg from "@/assets/bm-ai-automation.jpg";
+import heatImg from "@/assets/bm-heat-reuse.jpg";
 
 const currentRevenue = [
   {
