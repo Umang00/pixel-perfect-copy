@@ -60,12 +60,12 @@ const Slide3 = () => (
                   {s.title}
                 </h3>
               </div>
-              <p className="text-2xl text-foreground/90 leading-snug text-shadow-sm mb-8">
+              <p className="text-2xl text-foreground/90 leading-snug text-shadow-sm mb-6">
                 {s.summary}
               </p>
 
               {/* Tags */}
-              <div className="mt-auto flex flex-wrap gap-3">
+              <div className="flex flex-wrap gap-3">
                 {s.tags.map((tag, j) => (
                   <span
                     key={j}
