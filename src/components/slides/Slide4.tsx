@@ -42,7 +42,7 @@ const executionBullets = [
 ];
 
 const Slide4 = () => (
-  <SlideLayout bgImage={bgImg} overlay="bg-black/60">
+  <SlideLayout bgImage={bgImg} overlay="bg-black/40">
     <div className="flex flex-col h-full px-24 pt-16 pb-12">
       {/* Header */}
       <p className="text-accent uppercase tracking-[0.3em] text-xl font-bold mb-3 text-shadow-sm">Live Operations</p>
