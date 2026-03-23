@@ -10,21 +10,21 @@ const uses = [
 ];
 
 const Slide8 = () => (
-  <SlideLayout bgImage={aiImg} overlay="bg-black/80">
+  <SlideLayout bgImage={aiImg} overlay="bg-black/85">
     <div className="flex flex-col items-center justify-center h-full p-24 text-center">
-      <p className="text-accent uppercase tracking-[0.3em] text-lg font-medium mb-6">The Ask</p>
-      <h2 className="text-[160px] font-black text-foreground leading-none mb-3">
+      <p className="text-accent uppercase tracking-[0.3em] text-xl font-bold mb-6 text-shadow-sm">The Ask</p>
+      <h2 className="text-[160px] font-black text-accent leading-none mb-3 text-shadow-hero">
         $10M
       </h2>
-      <p className="text-3xl text-accent font-semibold mb-2">Convertible Preferred Equity</p>
-      <p className="text-2xl text-muted-foreground mb-16">
-        14 MW to 46 MW. One raise. Three times the capacity.
+      <p className="text-3xl text-primary font-bold mb-2">Convertible Preferred Equity</p>
+      <p className="text-2xl text-foreground/70 mb-16 text-shadow-sm">
+        <span className="text-accent font-semibold">14 MW</span> to <span className="text-accent font-semibold">46 MW</span>. One raise. Three times the capacity.
       </p>
-      <div className="w-full max-w-[1100px] bg-card/60 backdrop-blur border border-border rounded-2xl p-10 text-left">
-        <p className="text-sm text-accent uppercase tracking-widest font-semibold mb-6 text-center">Use of Funds</p>
+      <div className="w-full max-w-[1100px] bg-card/70 backdrop-blur border border-border rounded-2xl p-10 text-left">
+        <p className="text-sm text-accent uppercase tracking-widest font-bold mb-6 text-center">Use of Funds</p>
         <ul className="space-y-4">
           {uses.map((u, i) => (
-            <li key={i} className="flex gap-4 text-muted-foreground text-xl leading-relaxed">
+            <li key={i} className="flex gap-4 text-foreground/70 text-xl leading-relaxed">
               <span className="text-accent shrink-0 font-bold">{i + 1}.</span>
               {u}
             </li>
