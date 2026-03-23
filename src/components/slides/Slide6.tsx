@@ -72,8 +72,8 @@ const Slide6 = () => (
             <img src={u.image} alt={u.title} className="absolute inset-0 w-full h-full object-cover" loading="lazy" />
             <div className="absolute inset-0 bg-gradient-to-b from-black/80 via-black/55 to-black/75" />
             <div className="relative z-10 p-8 flex flex-col h-full">
-              <h3 className="text-3xl font-black text-foreground text-shadow-hero leading-tight mb-3">{u.title}</h3>
-              <p className="text-xl text-foreground/90 leading-snug text-shadow-sm">{u.desc}</p>
+              <h3 className="text-2xl font-black text-foreground text-shadow-hero leading-tight mb-2">{u.title}</h3>
+              <p className="text-base text-foreground/90 leading-snug text-shadow-sm">{u.desc}</p>
             </div>
           </div>
         ))}
