@@ -68,7 +68,7 @@ const Slide6 = () => (
       <p className="text-foreground uppercase tracking-widest text-2xl font-bold mb-4">Upcoming — Client Revenue Streams</p>
       <div className="flex gap-6 mb-8">
         {upcomingRevenue.map((u, i) => (
-          <div key={i} className="flex-1 relative rounded-2xl overflow-hidden h-[240px]">
+          <div key={i} className="flex-1 relative rounded-2xl overflow-hidden h-[220px]">
             <img src={u.image} alt={u.title} className="absolute inset-0 w-full h-full object-cover" loading="lazy" />
             <div className="absolute inset-0 bg-gradient-to-b from-black/80 via-black/55 to-black/75" />
             <div className="relative z-10 p-8 flex flex-col h-full">
