@@ -53,7 +53,7 @@ const Slide4 = () => (
       {/* Site cards */}
       <div className="flex gap-6 mb-8">
         {sites.map((site, i) => (
-          <div key={i} className="flex-1 relative rounded-2xl overflow-hidden h-[340px]">
+          <div key={i} className="flex-1 relative rounded-2xl overflow-hidden h-[400px]">
             <img src={site.image} alt={site.name} className="absolute inset-0 w-full h-full object-cover" />
             <div className="absolute inset-0 bg-gradient-to-b from-black/70 via-black/40 to-black/70" />
 
