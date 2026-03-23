@@ -42,28 +42,22 @@ const executionBullets = [
 ];
 
 const Slide4 = () => (
-  <SlideLayout bgImage={bgImg} overlay="bg-black/75">
+  <SlideLayout bgImage={bgImg} overlay="bg-black/60">
     <div className="flex flex-col h-full px-24 pt-16 pb-12">
       {/* Header */}
       <p className="text-accent uppercase tracking-[0.3em] text-xl font-bold mb-3 text-shadow-sm">Live Operations</p>
-      <h2 className="text-6xl font-black text-foreground tracking-tight mb-2 text-shadow-hero">
+      <h2 className="text-7xl font-black text-foreground tracking-tight mb-6 text-shadow-hero">
         The <span className="text-accent">Proof</span>
       </h2>
-      <p className="text-2xl text-foreground/80 mb-2 text-shadow-sm leading-snug">
-        Before we offer it to others — <span className="text-foreground font-semibold">we prove the core technology on ourselves.</span>
-      </p>
-      <p className="text-lg text-foreground/60 mb-6 text-shadow-sm">
-        Flexionics operates two hybrid data centre sites in Sweden, serving as the live proving ground for our proprietary operational stack:
-      </p>
 
       {/* Site cards */}
       <div className="flex gap-6 mb-8">
         {sites.map((site, i) => (
-          <div key={i} className="flex-1 relative rounded-2xl overflow-hidden h-[280px]">
+          <div key={i} className="flex-1 relative rounded-2xl overflow-hidden h-[340px]">
             <img src={site.image} alt={site.name} className="absolute inset-0 w-full h-full object-cover" />
             <div className="absolute inset-0 bg-gradient-to-b from-black/70 via-black/40 to-black/70" />
 
-            <div className="relative z-10 p-8 flex flex-col h-full justify-between">
+            <div className="relative z-10 p-10 flex flex-col h-full justify-between">
               <div>
                 <div className="flex items-center justify-between mb-4">
                   <div className="flex items-baseline gap-3">
@@ -77,14 +71,14 @@ const Slide4 = () => (
                 </div>
               </div>
 
-              <div className="flex gap-10">
+              <div className="flex gap-12">
                 <div>
-                  <p className="text-sm text-foreground/60 uppercase tracking-widest mb-1">Capacity</p>
-                  <p className="text-4xl font-bold text-accent">{site.capacity}</p>
+                  <p className="text-lg text-foreground/60 uppercase tracking-widest mb-1">Capacity</p>
+                  <p className="text-5xl font-bold text-accent">{site.capacity}</p>
                 </div>
                 <div>
-                  <p className="text-sm text-foreground/60 uppercase tracking-widest mb-1">Services</p>
-                  <p className="text-4xl font-bold text-foreground">{site.services}</p>
+                  <p className="text-lg text-foreground/60 uppercase tracking-widest mb-1">Services</p>
+                  <p className="text-5xl font-bold text-foreground">{site.services}</p>
                 </div>
               </div>
             </div>
@@ -92,12 +86,13 @@ const Slide4 = () => (
         ))}
       </div>
 
-      {/* Execution bullets — no box, just styled list */}
+      {/* Key Highlights */}
+      <p className="text-accent uppercase tracking-[0.3em] text-xl font-bold mb-4 text-shadow-sm">Key Highlights</p>
       <div className="space-y-3 flex-1">
         {executionBullets.map((b, i) => (
           <div key={i} className="flex gap-4 items-start text-2xl leading-relaxed">
             <span className="text-accent mt-1 shrink-0 text-2xl">●</span>
-            <p className="text-foreground/80 text-shadow-sm">
+            <p className="text-foreground/85 text-shadow-sm">
               {b.label && <span className="font-bold text-foreground">{b.label}: </span>}
               {b.text}
             </p>
