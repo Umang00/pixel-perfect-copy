@@ -22,8 +22,8 @@ const Index = () => {
 
   useEffect(() => {
     const handleKey = (e: KeyboardEvent) => {
-      if (e.key === "ArrowRight" || e.key === " ") { e.preventDefault(); next(); }
-      if (e.key === "ArrowLeft") { e.preventDefault(); prev(); }
+      if (e.key === "ArrowRight" || e.key === " ") {e.preventDefault();next();}
+      if (e.key === "ArrowLeft") {e.preventDefault();prev();}
       if (e.key === "Escape") document.exitFullscreen?.();
     };
     window.addEventListener("keydown", handleKey);
@@ -50,30 +50,30 @@ const Index = () => {
   return (
     <div
       ref={containerRef}
-      className="w-screen h-screen bg-black overflow-hidden relative flex items-center justify-center cursor-pointer select-none"
+      className="w-screen h-screen overflow-hidden relative flex items-center justify-center cursor-pointer select-none bg-black"
       onClick={(e) => {
         const x = e.clientX / window.innerWidth;
-        if (x > 0.5) next(); else prev();
-      }}
-    >
+        if (x > 0.5) next();else prev();
+      }}>
+      
       <div
         style={{ transform: `scale(${scale})`, transformOrigin: "center center" }}
-        className="w-[1920px] h-[1080px] flex-shrink-0"
-      >
+        className="w-[1920px] h-[1080px] flex-shrink-0">
+        
         <CurrentSlide />
       </div>
 
       {/* Dot indicators */}
       <div className="absolute bottom-6 left-1/2 -translate-x-1/2 flex gap-2 z-50">
-        {slides.map((_, i) => (
-          <button
-            key={i}
-            onClick={(e) => { e.stopPropagation(); setCurrent(i); }}
-            className={`w-2.5 h-2.5 rounded-full transition-all ${
-              i === current ? "bg-white w-8" : "bg-white/30 hover:bg-white/50"
-            }`}
-          />
-        ))}
+        {slides.map((_, i) =>
+        <button
+          key={i}
+          onClick={(e) => {e.stopPropagation();setCurrent(i);}}
+          className={`w-2.5 h-2.5 rounded-full transition-all ${
+          i === current ? "bg-white w-8" : "bg-white/30 hover:bg-white/50"}`
+          } />
+
+        )}
       </div>
 
       {/* Slide counter */}
@@ -82,14 +82,14 @@ const Index = () => {
           {current + 1} / {slides.length}
         </span>
         <button
-          onClick={(e) => { e.stopPropagation(); goFullscreen(); }}
-          className="text-white/40 hover:text-white transition-colors"
-        >
+          onClick={(e) => {e.stopPropagation();goFullscreen();}}
+          className="text-white/40 hover:text-white transition-colors">
+          
           <Maximize2 size={18} />
         </button>
       </div>
-    </div>
-  );
+    </div>);
+
 };
 
 export default Index;
