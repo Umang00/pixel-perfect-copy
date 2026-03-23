@@ -1,57 +1,68 @@
 import SlideLayout from "../SlideLayout";
 import gridImg from "@/assets/grid-infrastructure.jpg";
+import windImg from "@/assets/wind-farm-golden.jpg";
+import batteryImg from "@/assets/battery-storage.jpg";
 
 const problems = [
   {
-    title: "The Grid Is Unstable",
-    audience: "Grid Operators & TSOs",
-    bullets: [
-      "Frequency deviations are increasing as renewables replace synchronous generation",
-      "TSOs need fast-responding flexibility to maintain system balance",
-      "Traditional reserves (gas peakers) are slow, expensive, and carbon-intensive",
-    ],
+    num: "01",
+    title: "The Grid",
+    summary: "Too slow to absorb renewables — frequency deviations rising as synchronous generation disappears.",
+    image: gridImg,
   },
   {
-    title: "Wind Industry Is Being Strained",
-    audience: "Wind Farm Operators",
-    bullets: [
-      "Wind farms face curtailment — producing energy that can't reach the grid",
-      "Revenue is lost when wind blows but grid can't absorb it",
-    ],
+    num: "02",
+    title: "Wind Operators",
+    summary: "Curtailed, penalised, losing revenue — producing energy that can't reach the grid.",
+    image: windImg,
   },
   {
-    title: "Batteries Solve Only Part of the Problem",
-    audience: "Asset Owners & Investors",
-    bullets: [
-      "Battery storage is capital-intensive with long payback periods",
-      "Batteries degrade — limited cycle life reduces long-term returns",
-      "They can't provide sustained multi-hour flexibility at scale",
-    ],
+    num: "03",
+    title: "Batteries",
+    summary: "Limited duration, degrading, high capex — can't provide sustained multi-hour flexibility at scale.",
+    image: batteryImg,
   },
 ];
 
 const Slide2 = () => (
-  <SlideLayout bgImage={gridImg} overlay="bg-black/85">
-    <div className="flex flex-col h-full p-24">
-      <p className="text-accent uppercase tracking-[0.3em] text-xl font-bold mb-4 text-shadow-sm">The Landscape</p>
-      <div className="flex items-baseline gap-8 mb-12">
-        <h2 className="text-7xl font-black text-foreground tracking-tight text-shadow-hero">
-          The <span className="text-accent">Flexibility</span> Gap
-        </h2>
-      </div>
-      <div className="flex gap-8 flex-1">
+  <SlideLayout overlay="bg-black/95">
+    <div className="flex flex-col h-full px-24 pt-16 pb-12">
+      {/* Header */}
+      <h2 className="text-7xl font-black text-foreground tracking-tight mb-3 text-shadow-hero">
+        Three Structural <span className="text-accent">Problems</span>
+      </h2>
+      <p className="text-2xl text-muted-foreground mb-10">
+        All unsolved — creating value for whoever solves them first.
+      </p>
+
+      {/* Image cards */}
+      <div className="flex gap-6 flex-1 min-h-0">
         {problems.map((p, i) => (
-          <div key={i} className="flex-1 bg-card/70 backdrop-blur border border-border rounded-2xl p-8 flex flex-col">
-            <h3 className="text-3xl font-bold text-foreground mb-2">{p.title}</h3>
-            <p className="text-sm text-accent uppercase tracking-widest font-bold mb-6">Who feels it: {p.audience}</p>
-            <ul className="space-y-3 flex-1">
-              {p.bullets.map((b, j) => (
-                <li key={j} className="flex gap-3 text-foreground/70 text-xl leading-relaxed">
-                  <span className="text-accent mt-1 shrink-0">▸</span>
-                  {b}
-                </li>
-              ))}
-            </ul>
+          <div
+            key={i}
+            className="flex-1 relative rounded-2xl overflow-hidden group"
+          >
+            {/* Full-bleed image */}
+            <img
+              src={p.image}
+              alt={p.title}
+              className="absolute inset-0 w-full h-full object-cover"
+            />
+            {/* Gradient overlay — darker at top for title readability */}
+            <div className="absolute inset-0 bg-gradient-to-b from-black/70 via-black/20 to-black/60" />
+
+            {/* Text at top */}
+            <div className="relative z-10 p-8 flex flex-col h-full">
+              <div className="flex items-baseline gap-3 mb-3">
+                <span className="text-accent text-xl font-bold">{p.num}</span>
+                <h3 className="text-4xl font-black text-foreground text-shadow-hero">
+                  {p.title}
+                </h3>
+              </div>
+              <p className="text-xl text-foreground/80 leading-relaxed max-w-[90%] text-shadow-sm">
+                {p.summary}
+              </p>
+            </div>
           </div>
         ))}
       </div>
