@@ -15,7 +15,7 @@ const solutions = [
   },
   {
     num: "02",
-    title: "Wind Farm Partnerships",
+    title: "Wind Farm and District Heating Partnerships",
     summary:
       "Behind-the-meter compute absorbs curtailed generation. Wind operators earn passive revenue with zero operational burden.",
     tags: ["Curtailment absorption", "Passive revenue", "Zero ops burden"],
@@ -35,9 +35,7 @@ const Slide3 = () => (
   <SlideLayout bgImage={bgImg} overlay="bg-black/70">
     <div className="flex flex-col h-full px-24 pt-16 pb-12">
       {/* Header */}
-      <p className="text-accent uppercase tracking-[0.3em] text-xl font-bold mb-4 text-shadow-sm">
-        Our Response
-      </p>
+      <p className="text-accent uppercase tracking-[0.3em] text-xl font-bold mb-4 text-shadow-sm">Our Response</p>
       <h2 className="text-7xl font-black text-foreground tracking-tight mb-3 text-shadow-hero">
         Three <span className="text-accent">Solutions</span>
       </h2>
@@ -46,23 +44,15 @@ const Slide3 = () => (
       <div className="flex gap-6 flex-1 min-h-0">
         {solutions.map((s, i) => (
           <div key={i} className="flex-1 relative rounded-2xl overflow-hidden">
-            <img
-              src={s.image}
-              alt={s.title}
-              className="absolute inset-0 w-full h-full object-cover"
-            />
-            <div className="absolute inset-0 bg-gradient-to-b from-black/85 via-black/65 to-black/80" />
+            <img src={s.image} alt={s.title} className="absolute inset-0 w-full h-full object-cover" />
+            <div className="absolute inset-0 bg-gradient-to-b from-black/80 via-black/50 to-black/65" />
 
             <div className="relative z-10 p-10 flex flex-col h-full">
               <div className="flex items-baseline gap-4 mb-4">
                 <span className="text-accent text-2xl font-bold">{s.num}</span>
-                <h3 className="text-4xl font-black text-foreground text-shadow-hero leading-tight">
-                  {s.title}
-                </h3>
+                <h3 className="text-4xl font-black text-foreground text-shadow-hero leading-tight">{s.title}</h3>
               </div>
-              <p className="text-2xl text-foreground/90 leading-snug text-shadow-sm mb-6">
-                {s.summary}
-              </p>
+              <p className="text-2xl text-foreground/90 leading-snug text-shadow-sm mb-6">{s.summary}</p>
 
               {/* Tags */}
               <div className="flex flex-wrap gap-3">
