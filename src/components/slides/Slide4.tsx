@@ -42,7 +42,7 @@ const executionBullets = [
 ];
 
 const Slide4 = () => (
-  <SlideLayout bgImage={bgImg} overlay="bg-black/30">
+  <SlideLayout bgImage={bgImg} overlay="bg-black/40">
     <div className="flex flex-col h-full px-24 pt-16 pb-12">
       {/* Header */}
       <p className="text-accent uppercase tracking-[0.3em] text-xl font-bold mb-3 text-shadow-sm">Live Operations</p>
@@ -62,9 +62,7 @@ const Slide4 = () => (
                 <div className="flex items-center justify-between mb-4">
                   <div className="flex items-baseline gap-3">
                     <h3 className="text-5xl font-black text-foreground text-shadow-hero">{site.name}</h3>
-                    <span className="text-foreground/70 text-2xl">
-                      {site.region}, {site.country}
-                    </span>
+                    <span className="text-foreground/70 text-2xl">{site.region}, {site.country}</span>
                   </div>
                   <div className="flex items-center gap-2 bg-slide-emerald/20 border border-slide-emerald/40 rounded-full px-5 py-2">
                     <div className="w-3 h-3 rounded-full bg-slide-emerald animate-pulse" />
@@ -89,9 +87,7 @@ const Slide4 = () => (
       </div>
 
       {/* Key Highlights */}
-      <p className="text-foreground uppercase tracking-[0.3em] text-2xl font-bold mb-4 text-shadow-sm">
-        Key Highlights
-      </p>
+      <p className="text-foreground uppercase tracking-[0.3em] text-2xl font-bold mb-4 text-shadow-sm">Key Highlights</p>
       <div className="space-y-3 flex-1">
         {executionBullets.map((b, i) => (
           <div key={i} className="flex gap-4 items-start text-[1.7rem] leading-relaxed">
