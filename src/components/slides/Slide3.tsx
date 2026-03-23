@@ -17,8 +17,8 @@ const solutions = [
     num: "02",
     title: "Wind Farm and District Heating Partnerships",
     summary:
-      "Behind-the-meter compute absorbs curtailed generation. Wind operators earn passive revenue with zero operational burden.",
-    tags: ["Curtailment absorption", "Passive revenue", "Zero ops burden"],
+      "Behind-the-meter compute absorbs curtailed generation, earning passive revenue with zero operational burden.",
+    tags: ["Curtailment absorption", "Passive revenue", "Heating costs cut up to 50%"],
     image: windImg,
   },
   {
