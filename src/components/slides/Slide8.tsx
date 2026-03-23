@@ -51,12 +51,15 @@ const Slide8 = () => (
     <div className="flex flex-col h-full px-24 pt-16 pb-12">
       {/* Header — matching Slide 2/3 pattern: small label top-left, big title below */}
       <p className="text-accent uppercase tracking-[0.3em] text-xl font-bold mb-4 text-shadow-sm">The Ask</p>
-      <h2 className="text-7xl font-black text-foreground tracking-tight mb-3 text-shadow-hero">
+      <h2 className="text-7xl font-black text-foreground tracking-tight mb-2 text-shadow-hero">
         <span className="text-accent">$10M</span>
       </h2>
+      <p className="text-3xl text-foreground font-bold mb-6 text-shadow-sm">
+        Scaling 3x while building new capabilities
+      </p>
 
       {/* Centered subtitle */}
-      <p className="text-2xl text-foreground/80 uppercase tracking-widest font-bold mb-6 text-center text-shadow-sm">
+      <p className="text-3xl text-foreground/80 uppercase tracking-widest font-bold mb-6 text-center text-shadow-sm">
         Use of Funds
       </p>
 
