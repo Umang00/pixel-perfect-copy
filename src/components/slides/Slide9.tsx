@@ -18,13 +18,20 @@ const Slide9 = () => (
             <br />
             Of The <span className="text-accent">Future</span>
           </h1>
-          <p className="text-5xl font-bold leading-[1.4] tracking-tight text-shadow-hero">
-            <span className="text-foreground/80">Physical Energy Assets</span>
-            <br />
-            <span className="text-accent">AI-Enabled Technology</span>
-            <br />
-            <span className="text-foreground/80">Real-World Operational Experience</span>
-          </p>
+          <div className="flex flex-col gap-4 text-shadow-hero">
+            <div className="flex items-center gap-5">
+              <Zap size={40} className="text-accent flex-shrink-0" />
+              <span className="text-5xl font-bold tracking-tight text-foreground/80">Physical Energy Assets</span>
+            </div>
+            <div className="flex items-center gap-5">
+              <Brain size={40} className="text-accent flex-shrink-0" />
+              <span className="text-5xl font-bold tracking-tight text-accent">AI-Enabled Technology</span>
+            </div>
+            <div className="flex items-center gap-5">
+              <Settings size={40} className="text-accent flex-shrink-0" />
+              <span className="text-5xl font-bold tracking-tight text-foreground/80">Real-World Operational Experience</span>
+            </div>
+          </div>
         </div>
         <div className="flex flex-col items-center gap-6 mt-4 mr-12">
           <div className="bg-white rounded-3xl p-8">
