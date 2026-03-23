@@ -17,7 +17,7 @@ const Slide9 = () => (
             <br />
             Of The <span className="text-accent">Future</span>
           </h1>
-          <p className="text-4xl font-bold leading-[1.4] tracking-tight text-shadow-hero">
+          <p className="text-5xl font-bold leading-[1.4] tracking-tight text-shadow-hero">
             <span className="text-foreground/80">Physical Grid Infrastructure</span>
             <br />
             <span className="text-accent">AI-Enabled Automation</span>
