@@ -17,35 +17,35 @@ const funds = [
 ];
 
 const Slide8 = () => (
-  <SlideLayout bgImage={bgImg} overlay="bg-black/85">
+  <SlideLayout bgImage={bgImg} overlay="bg-black/60">
     <div className="flex h-full">
-      {/* Left — The Ask */}
-      <div className="w-[38%] flex flex-col items-center justify-center px-14 border-r border-foreground/10">
-        <p className="text-accent uppercase tracking-[0.3em] text-2xl font-bold mb-6 text-shadow-sm">
+      {/* Left — The Ask (20%) */}
+      <div className="w-[22%] flex flex-col items-center justify-center px-8 border-r border-foreground/10">
+        <p className="text-accent uppercase tracking-[0.3em] text-xl font-bold mb-5 text-shadow-sm">
           The Ask
         </p>
-        <h2 className="text-[140px] font-black text-accent leading-none mb-4 text-shadow-hero">
+        <h2 className="text-[110px] font-black text-accent leading-none mb-3 text-shadow-hero">
           $10M
         </h2>
-        <p className="text-3xl text-accent font-bold mb-3">
+        <p className="text-[28px] text-accent font-bold mb-4 text-center leading-tight">
           Convertible Preferred Equity
         </p>
-        <p className="text-2xl text-foreground/80 text-center text-shadow-sm leading-relaxed">
-          <span className="text-accent font-semibold">14 MW</span>{" "}
-          <span className="text-foreground">→</span>{" "}
-          <span className="text-accent font-semibold">46 MW</span>
+        <p className="text-4xl text-foreground font-bold text-center text-shadow-hero leading-snug">
+          <span className="text-accent">14 MW</span>{" "}
+          →{" "}
+          <span className="text-accent">46 MW</span>
         </p>
-        <p className="text-xl text-foreground/60 text-shadow-sm mt-1">
+        <p className="text-2xl text-foreground/80 text-shadow-sm mt-2 text-center font-semibold">
           One raise. Three times the capacity.
         </p>
       </div>
 
-      {/* Right — 3x2 Grid */}
-      <div className="w-[62%] flex flex-col justify-center px-10 py-8">
-        <p className="text-2xl text-accent uppercase tracking-widest font-bold mb-6 text-center text-shadow-sm">
+      {/* Right — 3x2 Grid (80%) */}
+      <div className="w-[78%] flex flex-col justify-center px-10 py-8">
+        <p className="text-2xl text-accent uppercase tracking-widest font-bold mb-5 text-center text-shadow-sm">
           Use of Funds
         </p>
-        <div className="grid grid-cols-3 grid-rows-2 gap-4 flex-1 max-h-[820px]">
+        <div className="grid grid-cols-3 grid-rows-2 gap-4 flex-1 max-h-[850px]">
           {funds.map((f) => (
             <div key={f.num} className="relative rounded-2xl overflow-hidden">
               <img
@@ -54,13 +54,13 @@ const Slide8 = () => (
                 className="absolute inset-0 w-full h-full object-cover"
                 loading="lazy"
               />
-              <div className="absolute inset-0 bg-gradient-to-b from-black/70 via-black/30 to-black/65" />
-              <div className="relative z-10 p-6 flex flex-col h-full">
+              <div className="absolute inset-0 bg-gradient-to-b from-black/80 via-black/50 to-black/75" />
+              <div className="relative z-10 p-7 flex flex-col h-full">
                 <span className="text-accent text-xl font-bold mb-2">{f.num}</span>
-                <h3 className="text-[26px] font-black text-foreground text-shadow-hero leading-tight mb-2">
+                <h3 className="text-3xl font-black text-foreground text-shadow-hero leading-tight mb-3">
                   {f.title}
                 </h3>
-                <p className="text-lg text-foreground/80 leading-snug text-shadow-sm">
+                <p className="text-xl text-foreground/85 leading-snug text-shadow-sm">
                   {f.desc}
                 </p>
               </div>
