@@ -32,12 +32,8 @@ const executionBullets = [
     text: "Our servers absorb excess generation the grid cannot take, increasing baseline site revenues by 5 to 6x",
   },
   {
-    label: "",
-    text: "Our proprietary Edge Controller drives sub-second responses live today",
-  },
-  {
-    label: "",
-    text: "Our Cloud Fleet Manager and AI Operations Engine are scaling this to fully automate multi-site dispatch",
+    label: "Today",
+    text: "Our proprietary Edge Controller drives sub-second responses live today; our Cloud Fleet Manager and AI Operations Engine are scaling this to fully automate multi-site dispatch",
   },
 ];
 
