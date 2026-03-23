@@ -18,10 +18,8 @@ const sites = [
 
 const executionBullets = [
   "Started as Bitcoin mining operation in 2018 — pivoted to grid flexibility in 2020",
-  "5–6× revenue increase after pivoting from pure compute to ancillary services",
   "Built proprietary Edge Controller for real-time site-level response",
   "Cloud Fleet Manager orchestrates multi-site dispatch and market bidding",
-  "Proven across 11,245+ mFRR activations with 99%+ delivery accuracy",
 ];
 
 const Slide4 = () => (
