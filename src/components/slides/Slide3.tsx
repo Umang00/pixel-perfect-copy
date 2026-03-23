@@ -32,7 +32,7 @@ const solutions = [
 ];
 
 const Slide3 = () => (
-  <SlideLayout bgImage={bgImg} overlay="bg-black/85">
+  <SlideLayout bgImage={bgImg} overlay="bg-black/70">
     <div className="flex flex-col h-full px-24 pt-16 pb-12">
       {/* Header */}
       <p className="text-accent uppercase tracking-[0.3em] text-xl font-bold mb-4 text-shadow-sm">
