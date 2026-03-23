@@ -32,6 +32,11 @@ const upcomingRevenue = [
     image: windPartnerImg,
   },
   {
+    title: "Heat Reuse",
+    desc: "Heat supply to district heating plants. Colocation can reduce municipal central heating costs by up to 50%",
+    image: heatImg,
+  },
+  {
     title: "AI Automation Licensing",
     desc: "Flexibility operators globally. SaaS & API access fees for automated bidding and fleet optimisation",
     image: aiImg,
