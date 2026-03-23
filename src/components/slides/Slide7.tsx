@@ -72,14 +72,14 @@ const Slide7 = () => (
       </h2>
 
       {/* Management cards */}
-      <div className="grid grid-cols-5 gap-5 mb-10 flex-1 min-h-0">
+      <div className="grid grid-cols-5 gap-5 mb-10">
         {management.map((m, i) => (
           <div key={i} className="bg-card/60 backdrop-blur border border-border rounded-2xl p-6 flex flex-col">
             <p className="text-2xl font-bold text-foreground mb-1">{m.name}</p>
             <p className="text-base text-accent uppercase tracking-widest mb-4 font-bold">{m.role}</p>
             <ul className="space-y-2 flex-1">
               {m.points.map((pt, j) => (
-                <li key={j} className="text-base text-foreground leading-snug flex items-start gap-2">
+                <li key={j} className="text-lg text-foreground leading-snug flex items-start gap-2">
                   <span className="text-accent mt-1 shrink-0">•</span>
                   <span>{pt}</span>
                 </li>
