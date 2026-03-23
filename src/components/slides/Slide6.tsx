@@ -61,7 +61,7 @@ const Slide6 = () => (
             <div className="absolute inset-0 bg-gradient-to-b from-black/80 via-black/55 to-black/75" />
             <div className="relative z-10 p-8 flex flex-col h-full">
               <h3 className="text-4xl font-black text-foreground text-shadow-hero leading-tight mb-3">{c.title}</h3>
-              <p className="text-xl text-foreground/90 leading-snug text-shadow-sm">{c.desc}</p>
+              <p className="text-2xl text-foreground/90 leading-snug text-shadow-sm">{c.desc}</p>
             </div>
           </div>
         ))}
