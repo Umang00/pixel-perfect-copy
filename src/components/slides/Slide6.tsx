@@ -38,7 +38,7 @@ const upcomingRevenue = [
 ];
 
 const Slide6 = () => (
-  <SlideLayout bgImage={windImg} overlay="bg-black/82">
+  <SlideLayout bgImage={windImg} overlay="bg-black/86">
     <div className="flex flex-col h-full px-24 pt-16 pb-12">
       {/* Header */}
       <p className="text-accent uppercase tracking-[0.3em] text-xl font-bold mb-4 text-shadow-sm">Business Model</p>
