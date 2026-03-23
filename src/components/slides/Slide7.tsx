@@ -79,7 +79,7 @@ const Slide7 = () => (
             <p className="text-base text-accent uppercase tracking-widest mb-4 font-bold">{m.role}</p>
             <ul className="space-y-2 flex-1">
               {m.points.map((pt, j) => (
-                <li key={j} className="text-base text-foreground leading-snug flex items-start gap-2">
+                <li key={j} className="text-lg text-foreground leading-snug flex items-start gap-2">
                   <span className="text-accent mt-1 shrink-0">•</span>
                   <span>{pt}</span>
                 </li>
