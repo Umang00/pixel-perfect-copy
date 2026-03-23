@@ -44,30 +44,30 @@ const team = [
 const Slide7 = () => (
   <SlideLayout bgImage={teamImg} overlay="bg-black/85">
     <div className="flex flex-col h-full p-24">
-      <p className="text-accent uppercase tracking-[0.3em] text-sm font-medium mb-4">The Operators</p>
-      <h2 className="text-6xl font-black text-foreground tracking-tight mb-14">
+      <p className="text-accent uppercase tracking-[0.3em] text-lg font-medium mb-4">The Operators</p>
+      <h2 className="text-7xl font-black text-foreground tracking-tight mb-14">
         Who Executes This
       </h2>
       {/* Management */}
       <div className="grid grid-cols-5 gap-5 mb-8">
         {management.map((m, i) => (
           <div key={i} className="bg-card/60 backdrop-blur border border-border rounded-2xl p-6 text-center">
-            <div className={`w-16 h-16 rounded-full bg-gradient-to-br ${m.bg} mx-auto mb-4 flex items-center justify-center`}>
-              <span className="text-2xl font-black text-foreground/60">{m.name[0]}</span>
+            <div className={`w-20 h-20 rounded-full bg-gradient-to-br ${m.bg} mx-auto mb-4 flex items-center justify-center`}>
+              <span className="text-3xl font-black text-foreground/60">{m.name[0]}</span>
             </div>
-            <p className="text-base font-bold text-foreground mb-1">{m.name}</p>
-            <p className="text-xs text-accent uppercase tracking-widest mb-3">{m.role}</p>
-            <p className="text-xs text-muted-foreground leading-relaxed">{m.credentials}</p>
+            <p className="text-xl font-bold text-foreground mb-1">{m.name}</p>
+            <p className="text-sm text-accent uppercase tracking-widest mb-3">{m.role}</p>
+            <p className="text-sm text-muted-foreground leading-relaxed">{m.credentials}</p>
           </div>
         ))}
       </div>
       {/* Ground team */}
-      <p className="text-xs text-muted-foreground uppercase tracking-widest mb-4">Ground Operations Team</p>
+      <p className="text-sm text-muted-foreground uppercase tracking-widest mb-4">Ground Operations Team</p>
       <div className="grid grid-cols-4 gap-5">
         {team.map((t, i) => (
           <div key={i} className="bg-secondary/30 backdrop-blur border border-border rounded-xl p-5 text-center">
-            <p className="text-sm font-semibold text-foreground mb-1">{t.name}</p>
-            <p className="text-xs text-muted-foreground">{t.role}</p>
+            <p className="text-lg font-semibold text-foreground mb-1">{t.name}</p>
+            <p className="text-sm text-muted-foreground">{t.role}</p>
           </div>
         ))}
       </div>

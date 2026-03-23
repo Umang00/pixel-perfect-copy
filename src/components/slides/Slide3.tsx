@@ -44,24 +44,24 @@ const solutions = [
 const Slide3 = () => (
   <SlideLayout bgImage={serverImg} overlay="bg-black/85">
     <div className="flex flex-col h-full p-24">
-      <p className="text-accent uppercase tracking-[0.3em] text-sm font-medium mb-4">Our Response</p>
-      <h2 className="text-6xl font-black text-foreground tracking-tight mb-3">
+      <p className="text-accent uppercase tracking-[0.3em] text-lg font-medium mb-4">Our Response</p>
+      <h2 className="text-7xl font-black text-foreground tracking-tight mb-3">
         Three Solutions
       </h2>
-      <p className="text-muted-foreground text-lg mb-12">
+      <p className="text-muted-foreground text-2xl mb-12">
         All three powered by our proprietary AI powered technology.
       </p>
       <div className="flex gap-8 flex-1">
         {solutions.map((s, i) => (
           <div key={i} className={`flex-1 bg-card/60 backdrop-blur border border-border rounded-2xl p-8 border-t-4 ${s.accent} flex flex-col`}>
-            <p className={`${s.accentText} text-xs tracking-[0.2em] uppercase font-semibold mb-2`}>{s.label}</p>
-            <p className="text-xs text-muted-foreground uppercase tracking-widest mb-4">
+            <p className={`${s.accentText} text-sm tracking-[0.2em] uppercase font-semibold mb-2`}>{s.label}</p>
+            <p className="text-sm text-muted-foreground uppercase tracking-widest mb-4">
               For: {s.audience}
             </p>
-            <p className="text-3xl font-black text-foreground mb-6">{s.title}</p>
+            <p className="text-4xl font-black text-foreground mb-6">{s.title}</p>
             <ul className="space-y-3 flex-1">
               {s.bullets.map((b, j) => (
-                <li key={j} className="flex gap-3 text-muted-foreground text-[14px] leading-relaxed">
+                <li key={j} className="flex gap-3 text-muted-foreground text-lg leading-relaxed">
                   <span className={`${s.accentText} mt-0.5 shrink-0`}>▸</span>
                   {b}
                 </li>
