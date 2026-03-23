@@ -10,22 +10,24 @@ const Slide9 = () => (
         <div className="absolute inset-0 bg-white/80 blur-3xl rounded-full scale-125" />
         <img src={logoSvg} alt="Flexionics" className="relative w-[600px]" />
       </div>
-      <div className="max-w-[900px]">
-        <h1 className="text-8xl font-black text-foreground leading-[1.05] tracking-tight mb-8 text-shadow-hero">
-          Help Us Build The <span className="text-accent">Energy Company</span>
-          <br />
-          Of The <span className="text-accent">Future</span>
-        </h1>
-        <p className="text-2xl text-foreground/70 leading-relaxed text-shadow-sm max-w-[800px]">
-          Combining physical grid infrastructure with AI-enabled automation and real-world operational expertise.
-        </p>
-        <div className="flex items-center gap-10 mt-12">
-          <div className="bg-white rounded-2xl p-6">
-            <img src={qrSvg} alt="QR Code" className="w-48 h-48" />
+      <div className="flex gap-16 items-start">
+        <div className="max-w-[1000px] flex-1">
+          <h1 className="text-8xl font-black text-foreground leading-[1.05] tracking-tight mb-8 text-shadow-hero">
+            Help Us Build The <span className="text-accent">Energy Company</span>
+            <br />
+            Of The <span className="text-accent">Future</span>
+          </h1>
+          <p className="text-5xl font-bold text-foreground leading-[1.2] tracking-tight text-shadow-hero max-w-[1000px]">
+            <span className="text-foreground/80">Physical Grid Infrastructure</span> ×{" "}
+            <span className="text-accent">AI Automation</span> ×{" "}
+            <span className="text-foreground/80">Real-World Expertise</span>
+          </p>
+        </div>
+        <div className="flex flex-col items-center gap-6 pt-2">
+          <div className="bg-white rounded-3xl p-8">
+            <img src={qrSvg} alt="QR Code" className="w-72 h-72" />
           </div>
-          <div className="flex flex-col gap-3">
-            <span className="text-accent text-2xl tracking-widest uppercase font-bold">JOIN US</span>
-          </div>
+          <span className="text-accent text-4xl tracking-widest uppercase font-black text-shadow-sm">JOIN US</span>
         </div>
       </div>
     </div>
