@@ -4,32 +4,31 @@ import logoSvg from "@/assets/logo-black-tagline.svg";
 import qrSvg from "@/assets/qr-flexionics-simple-black.svg";
 
 const Slide9 = () => (
-  <SlideLayout bgImage={heroImg} overlay="bg-black/75">
-    <div className="flex items-center justify-center h-full gap-32 p-24">
-      {/* Left: Logo + tagline */}
-      <div className="flex flex-col items-start max-w-[550px]">
-        <div className="relative inline-block mb-10">
-          <div className="absolute inset-0 bg-white/80 blur-3xl rounded-full scale-125" />
-          <img src={logoSvg} alt="Flexionics" className="relative w-[600px]" />
-        </div>
-        <h2 className="text-6xl font-black text-foreground tracking-tight mb-6 text-shadow-hero">
-          <span className="text-accent">Join</span> Us
-        </h2>
-        <p className="text-2xl text-foreground/70 leading-relaxed text-shadow-sm">
-          Help us build the <span className="text-accent font-semibold">energy company of the future</span> — combining physical grid infrastructure with AI-enabled automation and real-world operational expertise.
-        </p>
-        <div className="flex gap-6 mt-10">
-          <span className="text-accent text-lg tracking-widest uppercase font-bold">flexionics.com</span>
-          <span className="text-foreground/50 text-lg">·</span>
-          <span className="text-foreground/60 text-lg tracking-widest">info@flexionics.com</span>
-        </div>
+  <SlideLayout bgImage={heroImg} overlay="bg-gradient-to-r from-black/85 via-black/60 to-transparent">
+    <div className="flex flex-col justify-between h-full p-24">
+      <div className="relative inline-block">
+        <div className="absolute inset-0 bg-white/80 blur-3xl rounded-full scale-125" />
+        <img src={logoSvg} alt="Flexionics" className="relative w-[600px]" />
       </div>
-      {/* Right: QR */}
-      <div className="flex flex-col items-center">
-        <div className="bg-white rounded-3xl p-8">
-          <img src={qrSvg} alt="QR Code" className="w-72 h-72" />
+      <div className="max-w-[900px]">
+        <p className="text-accent uppercase tracking-[0.3em] text-2xl font-bold mb-6 text-shadow-sm">ECOSUMMIT 2026</p>
+        <h1 className="text-8xl font-black text-foreground leading-[1.05] tracking-tight mb-8 text-shadow-hero">
+          Help Us Build The <span className="text-accent">Energy Company</span><br />
+          Of The <span className="text-accent">Future</span>
+        </h1>
+        <p className="text-2xl text-foreground/70 leading-relaxed text-shadow-sm max-w-[800px]">
+          Combining physical grid infrastructure with AI-enabled automation and real-world operational expertise.
+        </p>
+        <div className="flex items-center gap-10 mt-12">
+          <div className="bg-white rounded-2xl p-6">
+            <img src={qrSvg} alt="QR Code" className="w-48 h-48" />
+          </div>
+          <div className="flex flex-col gap-3">
+            <span className="text-accent text-2xl tracking-widest uppercase font-bold">JOIN US</span>
+            <span className="text-foreground/60 text-xl tracking-widest">flexionics.com</span>
+            <span className="text-foreground/60 text-xl tracking-widest">info@flexionics.com</span>
+          </div>
         </div>
-        <p className="text-foreground/60 text-lg mt-6 uppercase tracking-widest font-bold">Scan to connect</p>
       </div>
     </div>
   </SlideLayout>
