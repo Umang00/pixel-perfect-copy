@@ -17,7 +17,7 @@ const solutions = [
     num: "02",
     title: "Wind Farm & District Heating Partnerships",
     summary:
-      "Behind-the-meter compute absorbs curtailed generation, earning passive revenue with zero operational burden." 
+      "Behind-the-meter compute absorbs curtailed generation, earning passive revenue with zero operational burden. " +
       "District Heating colocation can reduce municipal central heating costs by up to 50%.",
     tags: ["Curtailment absorption", "Passive revenue", "Zero ops burden"],
     image: windImg,
