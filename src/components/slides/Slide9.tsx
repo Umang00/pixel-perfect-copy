@@ -8,8 +8,9 @@ const Slide9 = () => (
     <div className="flex items-center justify-center h-full gap-32 p-24">
       {/* Left: Logo + tagline */}
       <div className="flex flex-col items-start max-w-[550px]">
-        <div className="bg-white/90 backdrop-blur-sm rounded-2xl px-10 py-6 inline-block mb-10">
-          <img src={logoSvg} alt="Flexionics" className="w-[600px]" />
+        <div className="relative inline-block mb-10">
+          <div className="absolute inset-0 bg-white/80 blur-3xl rounded-full scale-125" />
+          <img src={logoSvg} alt="Flexionics" className="relative w-[600px]" />
         </div>
         <h2 className="text-6xl font-black text-foreground tracking-tight mb-6 text-shadow-hero">
           <span className="text-accent">Join</span> Us
