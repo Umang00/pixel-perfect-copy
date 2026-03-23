@@ -48,17 +48,20 @@ const funds = [
 
 const Slide8 = () => (
   <SlideLayout bgImage={bgImg} overlay="bg-black/60">
-    <div className="flex flex-col h-full px-16 py-12">
-      {/* Top header — same pattern as Slide 2/3 */}
-      <div className="flex items-baseline gap-6 mb-6">
-        <h2 className="text-[80px] font-black text-accent leading-none text-shadow-hero">$10M</h2>
-        <p className="text-accent uppercase tracking-[0.3em] text-3xl font-bold text-shadow-sm">The Ask</p>
-        <span className="text-foreground/60 text-2xl mx-2">|</span>
-        <p className="text-foreground/80 uppercase tracking-widest text-2xl font-bold text-shadow-sm">Use of Funds</p>
-      </div>
+    <div className="flex flex-col h-full px-24 pt-16 pb-12">
+      {/* Header — matching Slide 2/3 pattern: small label top-left, big title below */}
+      <p className="text-accent uppercase tracking-[0.3em] text-xl font-bold mb-4 text-shadow-sm">The Ask</p>
+      <h2 className="text-7xl font-black text-foreground tracking-tight mb-3 text-shadow-hero">
+        <span className="text-accent">$10M</span>
+      </h2>
+
+      {/* Centered subtitle */}
+      <p className="text-2xl text-foreground/80 uppercase tracking-widest font-bold mb-6 text-center text-shadow-sm">
+        Use of Funds
+      </p>
 
       {/* Full-width 3x2 Grid */}
-      <div className="grid grid-cols-3 grid-rows-2 gap-5 flex-1">
+      <div className="grid grid-cols-3 grid-rows-2 gap-5 flex-1 min-h-0">
         {funds.map((f) => (
           <div key={f.num} className="relative rounded-2xl overflow-hidden">
             <img src={f.image} alt={f.title} className="absolute inset-0 w-full h-full object-cover" loading="lazy" />
