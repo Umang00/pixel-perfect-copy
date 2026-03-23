@@ -7,19 +7,19 @@ import batteryImg from "@/assets/battery-storage.jpg";
 const problems = [
   {
     num: "01",
-    title: "The Grid",
+    title: "Grid Is Unstable",
     summary: "Frequency deviations rising as synchronous generation disappears.",
     image: gridImg,
   },
   {
     num: "02",
-    title: "Wind Operators",
+    title: "Wind Industry Is Being Strained",
     summary: "Curtailed, penalised — producing energy that can't reach the grid.",
     image: windImg,
   },
   {
     num: "03",
-    title: "Batteries",
+    title: "Batteries Solve Only Part of the Problem",
     summary: "Limited duration, degrading, high capex — can't flex at scale.",
     image: batteryImg,
   },
