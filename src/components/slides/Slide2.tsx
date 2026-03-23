@@ -26,7 +26,7 @@ const problems = [
 ];
 
 const Slide2 = () => (
-  <SlideLayout bgImage={gridImg} overlay="bg-black/88">
+  <SlideLayout bgImage={heroImg} overlay="bg-black/88">
     <div className="flex flex-col h-full px-24 pt-16 pb-12">
       {/* Header */}
       <p className="text-accent uppercase tracking-[0.3em] text-xl font-bold mb-4 text-shadow-sm">The Landscape</p>
