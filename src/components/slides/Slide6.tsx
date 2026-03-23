@@ -5,6 +5,7 @@ import ancillaryImg from "@/assets/bm-ancillary-services.jpg";
 import faasImg from "@/assets/bm-faas-service.jpg";
 import windPartnerImg from "@/assets/bm-wind-partnership.jpg";
 import aiImg from "@/assets/bm-ai-automation.jpg";
+import heatImg from "@/assets/bm-heat-reuse.jpg";
 
 const currentRevenue = [
   {
@@ -29,6 +30,11 @@ const upcomingRevenue = [
     title: "Wind Farm Partnership",
     desc: "Wind & solar operators. Behind-the-meter compute absorbs curtailed generation. Revenue share from flexibility income",
     image: windPartnerImg,
+  },
+  {
+    title: "Heat Reuse",
+    desc: "Heat supply to district heating plants. Colocation can reduce municipal central heating costs by up to 50%",
+    image: heatImg,
   },
   {
     title: "AI Automation Licensing",
@@ -68,12 +74,12 @@ const Slide6 = () => (
       <p className="text-foreground uppercase tracking-widest text-2xl font-bold mb-4">Upcoming — Client Revenue Streams</p>
       <div className="flex gap-6 mb-8">
         {upcomingRevenue.map((u, i) => (
-          <div key={i} className="flex-1 relative rounded-2xl overflow-hidden h-[240px]">
+          <div key={i} className="flex-1 relative rounded-2xl overflow-hidden h-[220px]">
             <img src={u.image} alt={u.title} className="absolute inset-0 w-full h-full object-cover" loading="lazy" />
             <div className="absolute inset-0 bg-gradient-to-b from-black/80 via-black/55 to-black/75" />
             <div className="relative z-10 p-8 flex flex-col h-full">
-              <h3 className="text-3xl font-black text-foreground text-shadow-hero leading-tight mb-3">{u.title}</h3>
-              <p className="text-xl text-foreground/90 leading-snug text-shadow-sm">{u.desc}</p>
+              <h3 className="text-2xl font-black text-foreground text-shadow-hero leading-tight mb-2">{u.title}</h3>
+              <p className="text-base text-foreground/90 leading-snug text-shadow-sm">{u.desc}</p>
             </div>
           </div>
         ))}
