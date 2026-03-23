@@ -61,7 +61,7 @@ const team = [
 ];
 
 const Card = ({ name, role, points }: { name: string; role: string; points: string[] }) => (
-  <div className="bg-card/60 backdrop-blur border border-border rounded-2xl p-7">
+  <div className="bg-card/60 backdrop-blur border border-border rounded-2xl p-7 h-full">
     <p className="text-3xl font-bold text-foreground mb-1">{name}</p>
     <p className="text-xl text-accent uppercase tracking-widest mb-4 font-bold">{role}</p>
     <ul className="space-y-2">
