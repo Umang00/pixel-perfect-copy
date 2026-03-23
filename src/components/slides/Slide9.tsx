@@ -7,8 +7,13 @@ const Slide9 = () => (
   <SlideLayout bgImage={heroImg} overlay="bg-black/75">
     <div className="flex items-center justify-center h-full gap-32 p-24">
       {/* Left: Logo + tagline */}
-      <div className="flex flex-col items-start max-w-[550px]">
-        <img src={logoSvg} alt="Flexionics" className="w-[450px] brightness-0 invert mb-10" />
+      <div className="flex flex-col items-start max-w-[600px]">
+        {/* Logo with orange hand-drawn style border */}
+        <div className="relative w-fit mb-10">
+          <div className="border-[3px] border-accent rounded-[60px_80px_50px_70px] rotate-[-2deg] px-12 py-6">
+            <img src={logoSvg} alt="Flexionics" className="w-[500px] brightness-0 invert rotate-[2deg]" />
+          </div>
+        </div>
         <h2 className="text-6xl font-black text-foreground tracking-tight mb-6 text-shadow-hero">
           <span className="text-accent">Join</span> Us
         </h2>
@@ -24,7 +29,7 @@ const Slide9 = () => (
       {/* Right: QR */}
       <div className="flex flex-col items-center">
         <div className="bg-white rounded-3xl p-8">
-          <img src={qrSvg} alt="QR Code" className="w-72 h-72" />
+          <img src={qrSvg} alt="QR Code" className="w-80 h-80" />
         </div>
         <p className="text-foreground/60 text-lg mt-6 uppercase tracking-widest font-bold">Scan to connect</p>
       </div>
