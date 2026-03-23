@@ -61,7 +61,7 @@ const team = [
 ];
 
 const Card = ({ name, role, points }: { name: string; role: string; points: string[] }) => (
-  <div className="bg-card/60 backdrop-blur border border-border rounded-2xl p-7">
+  <div className="bg-card/60 backdrop-blur border border-border rounded-2xl p-7 h-full">
     <p className="text-3xl font-bold text-foreground mb-1">{name}</p>
     <p className="text-xl text-accent uppercase tracking-widest mb-4 font-bold">{role}</p>
     <ul className="space-y-2">
@@ -91,8 +91,10 @@ const Slide7 = () => (
       {/* Row 2: 2 cards centered */}
       <div className="flex gap-5 justify-center mb-8">
         {row2.map((m, i) => (
-          <div key={i} className="w-[calc(33.333%-7px)]">
-            <Card {...m} />
+          <div key={i} className="w-[calc(33.333%-7px)] flex">
+            <div className="flex-1">
+              <Card {...m} />
+            </div>
           </div>
         ))}
       </div>
