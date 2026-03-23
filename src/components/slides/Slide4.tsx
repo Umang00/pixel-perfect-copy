@@ -31,9 +31,6 @@ const Slide4 = () => (
       <h2 className="text-7xl font-black text-foreground tracking-tight mb-3 text-shadow-hero">
         The <span className="text-accent">Proof</span>
       </h2>
-      <p className="text-2xl text-foreground/70 mb-12 text-shadow-sm">
-        Before we offer it to others — we prove the core technology on ourselves.
-      </p>
       <div className="flex gap-8 mb-10">
         {sites.map((site, i) => (
           <div key={i} className="flex-1 bg-card/70 backdrop-blur border border-border rounded-2xl p-8">
