@@ -47,6 +47,12 @@ export default {
           DEFAULT: "hsl(var(--card))",
           foreground: "hsl(var(--card-foreground))",
         },
+        "slide-energy": "hsl(var(--slide-energy))",
+        "slide-energy-golden": "hsl(var(--slide-energy-golden))",
+        "slide-emerald": "hsl(var(--slide-emerald))",
+        "slide-data-blue": "hsl(var(--slide-data-blue))",
+          foreground: "hsl(var(--card-foreground))",
+        },
         sidebar: {
           DEFAULT: "hsl(var(--sidebar-background))",
           foreground: "hsl(var(--sidebar-foreground))",
