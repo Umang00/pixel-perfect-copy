@@ -8,7 +8,7 @@ import Slide6 from "@/components/slides/Slide6";
 import Slide7 from "@/components/slides/Slide7";
 import Slide8 from "@/components/slides/Slide8";
 import Slide9 from "@/components/slides/Slide9";
-import { Maximize2 } from "lucide-react";
+
 
 const slides = [Slide1, Slide2, Slide3, Slide4, Slide5, Slide6, Slide7, Slide8, Slide9];
 
@@ -63,31 +63,8 @@ const Index = () => {
         <CurrentSlide />
       </div>
 
-      {/* Dot indicators */}
-      <div className="absolute bottom-6 left-1/2 -translate-x-1/2 flex gap-2 z-50">
-        {slides.map((_, i) =>
-        <button
-          key={i}
-          onClick={(e) => {e.stopPropagation();setCurrent(i);}}
-          className={`w-2.5 h-2.5 rounded-full transition-all ${
-          i === current ? "bg-white w-8" : "bg-white/30 hover:bg-white/50"}`
-          } />
-
-        )}
-      </div>
-
-      {/* Slide counter */}
-      <div className="absolute top-6 right-6 z-50 flex items-center gap-4">
-        <span className="text-white/40 text-sm font-mono">
-          {current + 1} / {slides.length}
-        </span>
-        <button
-          onClick={(e) => {e.stopPropagation();goFullscreen();}}
-          className="text-white/40 hover:text-white transition-colors">
-          
-          <Maximize2 size={18} />
-        </button>
-      </div>
+      {/* Navigation dots — hidden but functional */}
+      {/* Slide counter — hidden but keyboard/click nav still works */}
     </div>);
 
 };
