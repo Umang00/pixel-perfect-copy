@@ -8,7 +8,9 @@ const Slide9 = () => (
     <div className="flex items-center justify-center h-full gap-32 p-24">
       {/* Left: Logo + tagline */}
       <div className="flex flex-col items-start max-w-[550px]">
-        <img src={logoSvg} alt="Flexionics" className="w-[700px] mb-10" style={{ filter: 'drop-shadow(0 0 12px rgba(255,255,255,0.7)) drop-shadow(0 0 4px rgba(255,255,255,0.5))' }} />
+        <div className="bg-white/90 backdrop-blur-sm rounded-2xl px-10 py-6 inline-block mb-10">
+          <img src={logoSvg} alt="Flexionics" className="w-[600px]" />
+        </div>
         <h2 className="text-6xl font-black text-foreground tracking-tight mb-6 text-shadow-hero">
           <span className="text-accent">Join</span> Us
         </h2>
