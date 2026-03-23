@@ -19,7 +19,7 @@ const Slide1 = () =>
       </div>
       <div className="flex items-center gap-6">
         <div className="h-px w-16 bg-accent">{"\n"}</div>
-        <p className="text-muted-foreground text-sm tracking-widest uppercase">{"\n"}</p>
+        <p className="text-muted-foreground text-sm tracking-widest uppercase">BERLIN · MARCH 2026</p>
       </div>
     </div>
   </SlideLayout>;
