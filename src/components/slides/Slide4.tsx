@@ -87,10 +87,10 @@ const Slide4 = () => (
       </div>
 
       {/* Key Highlights */}
-      <p className="text-accent uppercase tracking-[0.3em] text-xl font-bold mb-4 text-shadow-sm">Key Highlights</p>
+      <p className="text-foreground uppercase tracking-[0.3em] text-2xl font-bold mb-4 text-shadow-sm">Key Highlights</p>
       <div className="space-y-3 flex-1">
         {executionBullets.map((b, i) => (
-          <div key={i} className="flex gap-4 items-start text-2xl leading-relaxed">
+          <div key={i} className="flex gap-4 items-start text-[1.7rem] leading-relaxed">
             <span className="text-accent mt-1 shrink-0 text-2xl">●</span>
             <p className="text-foreground/85 text-shadow-sm">
               {b.label && <span className="font-bold text-foreground">{b.label}: </span>}
