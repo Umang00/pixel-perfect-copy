@@ -2,6 +2,7 @@ import SlideLayout from "../SlideLayout";
 import heroImg from "@/assets/hero-datacenter-dusk.jpg";
 import logoSvg from "@/assets/logo-black-tagline.svg";
 import qrSvg from "@/assets/qr-flexionics-simple-black.svg";
+import { Zap, Brain, Settings } from "lucide-react";
 
 const Slide9 = () => (
   <SlideLayout bgImage={heroImg} overlay="bg-gradient-to-r from-black/85 via-black/60 to-transparent">
