@@ -2,12 +2,12 @@ import SlideLayout from "../SlideLayout";
 import batteryImg from "@/assets/battery-storage.jpg";
 
 const metrics = [
-  { value: ">$6M", label: "Total Revenue", color: "text-slide-emerald" },
-  { value: "58%", label: "Ancillary Services Share", color: "text-accent" },
-  { value: "229.5 GWh", label: "Grid Capacity Committed", color: "text-slide-data-blue" },
-  { value: "26.6 GWh", label: "Real Energy Activation Deliveries", color: "text-foreground" },
+  { value: ">$6M", label: "Total Revenue", color: "text-accent" },
+  { value: "58%", label: "Ancillary Services Share", color: "text-slide-emerald" },
+  { value: "229.5 GWh", label: "Grid Capacity Committed", color: "text-accent" },
+  { value: "26.6 GWh", label: "Real Energy Activation Deliveries", color: "text-slide-emerald" },
   { value: "11,245", label: "mFRR Activations (SE1)", color: "text-accent" },
-  { value: "$712k", label: "Peak Mth Ancillary Rev (June 2025)", color: "text-slide-energy-golden" },
+  { value: "$712k", label: "Peak Mth Ancillary Rev (June 2025)", color: "text-slide-emerald" },
 ];
 
 const Slide5 = () => (
