@@ -1,29 +1,35 @@
 import SlideLayout from "../SlideLayout";
-import batteryImg from "@/assets/battery-storage.jpg";
+import aiImg from "@/assets/ai-automation.jpg";
 
 const uses = [
-  { pct: "40%", label: "Site Expansion", desc: "Scale to 50MW managed capacity" },
-  { pct: "25%", label: "AI Platform", desc: "Autonomous grid optimization" },
-  { pct: "20%", label: "Market Entry", desc: "Finland, Denmark, Germany" },
-  { pct: "15%", label: "Working Capital", desc: "Team growth & operations" },
+  "Expand from 14 MW to 46 MW managed capacity across Nordic sites",
+  "Deploy FaaS platform for third-party data centre clients",
+  "Launch wind-to-heat partnerships with municipal networks",
+  "Scale AI automation platform (Edge Controller + Cloud Fleet Manager)",
+  "Working capital for team growth, market entry (Finland, Denmark, Germany)",
 ];
 
 const Slide8 = () => (
-  <SlideLayout bgImage={batteryImg} overlay="bg-black/75">
+  <SlideLayout bgImage={aiImg} overlay="bg-black/80">
     <div className="flex flex-col items-center justify-center h-full p-24 text-center">
       <p className="text-accent uppercase tracking-[0.3em] text-sm font-medium mb-6">The Ask</p>
-      <h2 className="text-[140px] font-black text-foreground leading-none mb-4">
-        €10M
+      <h2 className="text-[140px] font-black text-foreground leading-none mb-3">
+        $10M
       </h2>
-      <p className="text-2xl text-muted-foreground mb-20">Series A · Growth Round</p>
-      <div className="flex gap-8 w-full max-w-[1200px]">
-        {uses.map((u, i) => (
-          <div key={i} className="flex-1 bg-card/60 backdrop-blur border border-border rounded-2xl p-8">
-            <p className="text-4xl font-black text-accent mb-2">{u.pct}</p>
-            <p className="text-lg font-bold text-foreground mb-1">{u.label}</p>
-            <p className="text-sm text-muted-foreground">{u.desc}</p>
-          </div>
-        ))}
+      <p className="text-2xl text-accent font-semibold mb-2">Convertible Preferred Equity</p>
+      <p className="text-xl text-muted-foreground mb-16">
+        14 MW to 46 MW. One raise. Three times the capacity.
+      </p>
+      <div className="w-full max-w-[1100px] bg-card/60 backdrop-blur border border-border rounded-2xl p-10 text-left">
+        <p className="text-xs text-accent uppercase tracking-widest font-semibold mb-6 text-center">Use of Funds</p>
+        <ul className="space-y-4">
+          {uses.map((u, i) => (
+            <li key={i} className="flex gap-4 text-muted-foreground text-lg leading-relaxed">
+              <span className="text-accent shrink-0 font-bold">{i + 1}.</span>
+              {u}
+            </li>
+          ))}
+        </ul>
       </div>
     </div>
   </SlideLayout>
