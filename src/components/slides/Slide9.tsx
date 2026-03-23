@@ -7,13 +7,13 @@ const Slide9 = () => (
   <SlideLayout bgImage={heroImg} overlay="bg-black/70">
     <div className="flex items-center justify-center h-full gap-32 p-24">
       {/* Left: Logo + tagline */}
-      <div className="flex flex-col items-start">
+      <div className="flex flex-col items-start max-w-[550px]">
         <img src={logoSvg} alt="Flexionics" className="w-96 brightness-0 invert mb-10" />
-        <h2 className="text-5xl font-black text-foreground tracking-tight mb-4">
+        <h2 className="text-5xl font-black text-foreground tracking-tight mb-6">
           Join Us
         </h2>
-        <p className="text-xl text-muted-foreground max-w-[400px]">
-          Let's build the flexible energy grid the world needs.
+        <p className="text-lg text-muted-foreground leading-relaxed">
+          Help us build the energy company of the future — combining physical grid infrastructure with AI-enabled automation and real-world operational expertise.
         </p>
         <div className="flex gap-6 mt-10">
           <span className="text-accent text-sm tracking-widest uppercase">flexionics.com</span>
