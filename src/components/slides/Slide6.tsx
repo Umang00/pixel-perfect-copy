@@ -51,9 +51,6 @@ const Slide6 = () => (
       <h2 className="text-7xl font-black text-foreground tracking-tight mb-3 text-shadow-hero">
         <span className="text-accent">Dual</span> Revenue Engine
       </h2>
-      <p className="text-2xl text-foreground/80 mb-8 text-shadow-sm">
-        We earn dual revenue on our assets. And we're opening that to others.
-      </p>
 
       {/* Current Revenue — 2 cards */}
       <p className="text-foreground uppercase tracking-widest text-2xl font-bold mb-4">Current — Our Asset Revenue</p>
@@ -71,7 +68,9 @@ const Slide6 = () => (
       </div>
 
       {/* Upcoming Revenue — 3 cards */}
-      <p className="text-foreground uppercase tracking-widest text-2xl font-bold mb-4">Upcoming — Client Revenue Streams</p>
+      <p className="text-foreground uppercase tracking-widest text-2xl font-bold mb-4">
+        Upcoming — Client Revenue Streams
+      </p>
       <div className="flex gap-6 mb-8">
         {upcomingRevenue.map((u, i) => (
           <div key={i} className="flex-1 relative rounded-2xl overflow-hidden h-[220px]">
