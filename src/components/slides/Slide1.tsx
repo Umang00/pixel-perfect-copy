@@ -9,18 +9,10 @@ const Slide1 = () => (
       <div className="max-w-[900px]">
         <p className="text-accent uppercase tracking-[0.3em] text-2xl font-bold mb-6 text-shadow-sm">ECOSUMMIT 2026</p>
         <h1 className="text-8xl font-black text-foreground leading-[1.05] tracking-tight mb-8 text-shadow-hero">
-          Transforming <span className="text-accent">Compute</span><br />
-          Into Grid <span className="text-accent">Flexibility</span>
+          Transforming <span className="text-accent">Compute Infrastructure</span><br />
+          Into High Value <span className="text-accent">Grid Flexibility</span>
         </h1>
-        <p className="text-2xl text-foreground/80 font-light max-w-[700px] text-shadow-sm">
-          Transforming compute infrastructure into high-value grid flexibility.
-        </p>
       </div>
-      <div className="flex items-center gap-6">
-        <div className="h-px w-16 bg-accent" />
-        <p className="text-foreground/70 text-lg tracking-widest uppercase text-shadow-sm">BERLIN · MARCH 2026</p>
-      </div>
-    </div>
   </SlideLayout>
 );
 
