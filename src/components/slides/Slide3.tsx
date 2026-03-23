@@ -51,7 +51,7 @@ const Slide3 = () => (
               alt={s.title}
               className="absolute inset-0 w-full h-full object-cover"
             />
-            <div className="absolute inset-0 bg-gradient-to-b from-black/75 via-black/30 to-black/50" />
+            <div className="absolute inset-0 bg-gradient-to-b from-black/80 via-black/50 to-black/65" />
 
             <div className="relative z-10 p-10 flex flex-col h-full">
               <div className="flex items-baseline gap-4 mb-4">
