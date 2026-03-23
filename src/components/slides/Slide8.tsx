@@ -48,31 +48,28 @@ const funds = [
 
 const Slide8 = () => (
   <SlideLayout bgImage={bgImg} overlay="bg-black/60">
-    <div className="flex h-full">
-      {/* Left — The Ask (20%) */}
-      <div className="w-[22%] flex flex-col items-center justify-center px-8 border-r border-foreground/10">
-        <p className="text-accent uppercase tracking-[0.3em] text-xl font-bold mb-5 text-shadow-sm">The Ask</p>
-        <h2 className="text-[110px] font-black text-accent leading-none mb-3 text-shadow-hero">$10M</h2>
+    <div className="flex flex-col h-full px-16 py-12">
+      {/* Top header — same pattern as Slide 2/3 */}
+      <div className="flex items-baseline gap-6 mb-6">
+        <h2 className="text-[80px] font-black text-accent leading-none text-shadow-hero">$10M</h2>
+        <p className="text-accent uppercase tracking-[0.3em] text-3xl font-bold text-shadow-sm">The Ask</p>
+        <span className="text-foreground/60 text-2xl mx-2">|</span>
+        <p className="text-foreground/80 uppercase tracking-widest text-2xl font-bold text-shadow-sm">Use of Funds</p>
       </div>
 
-      {/* Right — 3x2 Grid (80%) */}
-      <div className="w-[78%] flex flex-col justify-center px-10 py-8">
-        <p className="text-2xl text-accent uppercase tracking-widest font-bold mb-5 text-center text-shadow-sm">
-          Use of Funds
-        </p>
-        <div className="grid grid-cols-3 grid-rows-2 gap-4 flex-1 max-h-[850px]">
-          {funds.map((f) => (
-            <div key={f.num} className="relative rounded-2xl overflow-hidden">
-              <img src={f.image} alt={f.title} className="absolute inset-0 w-full h-full object-cover" loading="lazy" />
-              <div className="absolute inset-0 bg-gradient-to-b from-black/80 via-black/50 to-black/75" />
-              <div className="relative z-10 p-7 flex flex-col h-full">
-                <span className="text-accent text-xl font-bold mb-2">{f.num}</span>
-                <h3 className="text-3xl font-black text-foreground text-shadow-hero leading-tight mb-3">{f.title}</h3>
-                <p className="text-xl text-foreground/85 leading-snug text-shadow-sm">{f.desc}</p>
-              </div>
+      {/* Full-width 3x2 Grid */}
+      <div className="grid grid-cols-3 grid-rows-2 gap-5 flex-1">
+        {funds.map((f) => (
+          <div key={f.num} className="relative rounded-2xl overflow-hidden">
+            <img src={f.image} alt={f.title} className="absolute inset-0 w-full h-full object-cover" loading="lazy" />
+            <div className="absolute inset-0 bg-gradient-to-b from-black/80 via-black/50 to-black/75" />
+            <div className="relative z-10 p-8 flex flex-col h-full">
+              <span className="text-accent text-2xl font-bold mb-2">{f.num}</span>
+              <h3 className="text-4xl font-black text-foreground text-shadow-hero leading-tight mb-3">{f.title}</h3>
+              <p className="text-[22px] text-foreground/85 leading-snug text-shadow-sm">{f.desc}</p>
             </div>
-          ))}
-        </div>
+          </div>
+        ))}
       </div>
     </div>
   </SlideLayout>
