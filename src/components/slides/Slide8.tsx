@@ -59,7 +59,7 @@ const Slide8 = () => (
       </p>
 
       {/* Centered subtitle */}
-      <p className="text-3xl text-foreground/80 uppercase tracking-widest font-bold mb-6 text-center text-shadow-sm">
+      <p className="text-3xl text-foreground uppercase tracking-widest font-bold mb-6 text-center text-shadow-sm">
         Use of Funds
       </p>
 
