@@ -50,7 +50,7 @@ const Slide6 = () => (
       </p>
 
       {/* Current Revenue — 2 cards */}
-      <p className="text-foreground uppercase tracking-widest text-lg font-bold mb-4">Current — Our Asset Revenue</p>
+      <p className="text-foreground uppercase tracking-widest text-2xl font-bold mb-4">Current — Our Asset Revenue</p>
       <div className="flex gap-6 mb-6">
         {currentRevenue.map((c, i) => (
           <div key={i} className="flex-1 relative rounded-2xl overflow-hidden h-[240px]">
