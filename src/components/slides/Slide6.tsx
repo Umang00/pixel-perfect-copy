@@ -9,7 +9,7 @@ import aiImg from "@/assets/bm-ai-automation.jpg";
 const currentRevenue = [
   {
     title: "Compute Revenue",
-    desc: "Continuous baseline operation during grid standby — Bitcoin mining & HPC workloads generating revenue 24/7",
+    desc: "Our hardware runs continuous compute workloads during grid standby — generating baseline revenue around the clock",
     image: computeImg,
   },
   {
