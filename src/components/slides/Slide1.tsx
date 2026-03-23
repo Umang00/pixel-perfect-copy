@@ -13,6 +13,7 @@ const Slide1 = () => (
           Into High Value <span className="text-accent">Grid Flexibility</span>
         </h1>
       </div>
+    </div>
   </SlideLayout>
 );
 
