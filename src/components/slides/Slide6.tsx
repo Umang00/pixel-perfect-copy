@@ -24,11 +24,16 @@ const Slide6 = () => (
           <ul className="space-y-4 flex-1">
             <li className="flex gap-3 text-foreground/70 text-xl">
               <span className="text-accent shrink-0">▸</span>
-              <span><span className="text-foreground font-semibold">Compute Revenue</span> — Bitcoin mining & HPC workloads</span>
+              <span>
+                <span className="text-foreground font-semibold">Compute Revenue</span> — Bitcoin mining & HPC workloads
+              </span>
             </li>
             <li className="flex gap-3 text-foreground/70 text-xl">
               <span className="text-accent shrink-0">▸</span>
-              <span><span className="text-foreground font-semibold">Ancillary Services</span> — Capacity payments (SVK) + Energy activation fees</span>
+              <span>
+                <span className="text-foreground font-semibold">Ancillary Services</span> — Capacity payments (SVK) +
+                Energy activation fees
+              </span>
             </li>
           </ul>
         </div>
@@ -44,25 +49,29 @@ const Slide6 = () => (
           <ul className="space-y-4 flex-1">
             <li className="flex gap-3 text-foreground/70 text-xl">
               <span className="text-primary shrink-0">▸</span>
-              <span><span className="text-foreground font-semibold">FaaS Service Fee</span> — Revenue share from client site flexibility</span>
+              <span>
+                <span className="text-foreground font-semibold">FaaS Service Fee</span> — Revenue share from client site
+                flexibility
+              </span>
             </li>
             <li className="flex gap-3 text-foreground/70 text-xl">
               <span className="text-primary shrink-0">▸</span>
-              <span><span className="text-foreground font-semibold">Wind Farm Partnership</span> — Curtailment-to-heat conversion</span>
+              <span>
+                <span className="text-foreground font-semibold">Wind Farm Partnership</span> — Curtailment-to-heat
+                conversion
+              </span>
             </li>
             <li className="flex gap-3 text-foreground/70 text-xl">
               <span className="text-primary shrink-0">▸</span>
-              <span><span className="text-foreground font-semibold">AI Automation Licensing</span> — SaaS for fleet optimization</span>
+              <span>
+                <span className="text-foreground font-semibold">AI Automation Licensing</span> — SaaS for fleet
+                optimization
+              </span>
             </li>
           </ul>
         </div>
       </div>
-      {/* Quote */}
-      <div className="mt-8 bg-card/50 backdrop-blur border border-accent/30 rounded-xl px-12 py-5 text-center">
-        <p className="text-foreground/80 text-2xl italic">
-          "The <span className="text-accent font-semibold not-italic">AI powered technology</span> business multiplies our revenue without proportional CapEx."
-        </p>
-      </div>
+
       {/* Unit Economics */}
       <div className="flex gap-6 mt-6">
         {[
