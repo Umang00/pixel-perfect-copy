@@ -37,7 +37,7 @@ const row2 = [
     role: "Head of Flexibility",
     points: [
       "MSc Renewable Energy, KTH",
-      "Energy System Capacity Expansion and Dispatch Optimization",
+      "Energy System Capacity Expansion & Dispatch Optimization",
       "Smart Grids and VPP Expert",
     ],
   },
