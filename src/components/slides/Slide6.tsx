@@ -57,7 +57,7 @@ const Slide6 = () => (
       <div className="flex gap-6 mb-6">
         {currentRevenue.map((c, i) => (
           <div key={i} className="flex-1 relative rounded-2xl overflow-hidden h-[240px]">
-            <img src={c.image} alt={c.title} className="absolute inset-0 w-full h-full object-cover" loading="lazy" />
+            <img src={c.image} alt={c.title} className="absolute inset-0 w-full h-full object-cover" loading="eager" />
             <div className="absolute inset-0 bg-gradient-to-b from-black/80 via-black/55 to-black/75" />
             <div className="relative z-10 p-8 flex flex-col h-full">
               <h3 className="text-4xl font-black text-foreground text-shadow-hero leading-tight mb-3">{c.title}</h3>
@@ -74,7 +74,7 @@ const Slide6 = () => (
       <div className="grid grid-cols-2 gap-6 mb-6">
         {upcomingRevenue.map((u, i) => (
           <div key={i} className="relative rounded-2xl overflow-hidden h-[180px]">
-            <img src={u.image} alt={u.title} className="absolute inset-0 w-full h-full object-cover" loading="lazy" />
+            <img src={u.image} alt={u.title} className="absolute inset-0 w-full h-full object-cover" loading="eager" />
             <div className="absolute inset-0 bg-gradient-to-b from-black/80 via-black/55 to-black/75" />
             <div className="relative z-10 p-8 flex flex-col h-full">
               <h3 className="text-3xl font-black text-foreground text-shadow-hero leading-tight mb-2">{u.title}</h3>

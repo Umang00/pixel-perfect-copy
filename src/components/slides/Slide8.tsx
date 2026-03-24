@@ -67,7 +67,7 @@ const Slide8 = () => (
       <div className="grid grid-cols-3 grid-rows-2 gap-5 flex-1 min-h-0">
         {funds.map((f) => (
           <div key={f.num} className="relative rounded-2xl overflow-hidden">
-            <img src={f.image} alt={f.title} className="absolute inset-0 w-full h-full object-cover" loading="lazy" />
+            <img src={f.image} alt={f.title} className="absolute inset-0 w-full h-full object-cover" loading="eager" />
             <div className="absolute inset-0 bg-gradient-to-b from-black/80 via-black/50 to-black/75" />
             <div className="relative z-10 p-8 flex flex-col h-full">
               <span className="text-accent text-2xl font-bold mb-2">{f.num}</span>

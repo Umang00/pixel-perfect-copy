@@ -13,9 +13,12 @@ import Slide9 from "@/components/slides/Slide9";
 const slides = [Slide1, Slide2, Slide3, Slide4, Slide5, Slide6, Slide7, Slide8, Slide9];
 
 const Index = () => {
+  const isPdfExport = new URLSearchParams(window.location.search).get("export") === "pdf";
   const [current, setCurrent] = useState(0);
   const containerRef = useRef<HTMLDivElement>(null);
   const [scale, setScale] = useState(1);
+  const scaledWidth = 1920 * scale;
+  const scaledHeight = 1080 * scale;
 
   const next = useCallback(() => setCurrent((c) => Math.min(c + 1, slides.length - 1)), []);
   const prev = useCallback(() => setCurrent((c) => Math.max(c - 1, 0)), []);
@@ -47,6 +50,22 @@ const Index = () => {
 
   const CurrentSlide = slides[current];
 
+  if (isPdfExport) {
+    return (
+      <div className="pdf-export bg-black">
+        {slides.map((SlideComponent, index) => (
+          <section key={index} className="pdf-slide-page">
+            <div className="pdf-slide-viewport">
+              <div className="pdf-slide-frame">
+                <SlideComponent />
+              </div>
+            </div>
+          </section>
+        ))}
+      </div>
+    );
+  }
+
   return (
     <div
       ref={containerRef}
@@ -57,10 +76,18 @@ const Index = () => {
       }}>
       
       <div
-        style={{ transform: `scale(${scale})`, transformOrigin: "center center" }}
-        className="w-[1920px] h-[1080px] flex-shrink-0">
-        
-        <CurrentSlide />
+        style={{ width: `${scaledWidth}px`, height: `${scaledHeight}px` }}
+        className="relative flex-shrink-0">
+        <div
+          style={{
+            width: "1920px",
+            height: "1080px",
+            transform: `scale(${scale})`,
+            transformOrigin: "top left",
+          }}
+        >
+          <CurrentSlide />
+        </div>
       </div>
 
       {/* Navigation dots — hidden but functional */}
