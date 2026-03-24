@@ -43,12 +43,12 @@ const Slide4 = () => (
       </h2>
 
       {/* Site cards */}
-      <div className="flex gap-6 mb-8">
+      <div className="flex gap-6 mb-10">
         {sites.map((site, i) => (
-          <div key={i} className="flex-1 bg-card/70 backdrop-blur border border-border rounded-2xl overflow-hidden h-[400px]">
+          <div key={i} className="flex-1 bg-card/70 backdrop-blur border border-border rounded-2xl overflow-hidden h-[260px]">
             <div className="p-10 flex flex-col h-full justify-between">
               <div>
-                <div className="flex items-center justify-between mb-4">
+                <div className="flex items-center justify-between">
                   <div className="flex items-baseline gap-3">
                     <h3 className="text-5xl font-black text-foreground text-shadow-hero">{site.name}</h3>
                     <span className="text-foreground/70 text-2xl">
@@ -78,12 +78,12 @@ const Slide4 = () => (
       </div>
 
       {/* Key Highlights */}
-      <p className="text-foreground uppercase tracking-[0.3em] text-2xl font-bold mb-4 text-shadow-sm">
+      <p className="text-foreground uppercase tracking-[0.3em] text-2xl font-bold mb-6 text-shadow-sm">
         Key Highlights
       </p>
-      <div className="space-y-3 flex-1">
+      <div className="space-y-5 flex-1">
         {executionBullets.map((b, i) => (
-          <div key={i} className="flex gap-4 items-start text-[1.7rem] leading-relaxed">
+          <div key={i} className="flex gap-4 items-start text-[2rem] leading-relaxed">
             <span className="text-accent mt-1 shrink-0 text-2xl">●</span>
             <p className="text-foreground/85 text-shadow-sm">
               {b.label && <span className="font-bold text-foreground">{b.label}: </span>}
