@@ -52,9 +52,26 @@ const Slide6 = () => (
         <span className="text-accent">Dual</span> Revenue Engine
       </h2>
 
-      {/* Current Revenue — 2 cards */}
+      {/* TODAY section */}
       <p className="text-foreground uppercase tracking-widest text-2xl font-bold mb-4">Today</p>
+
+      {/* Unit Economics */}
       <div className="flex gap-6 mb-5">
+        {[
+          { value: "~$450k", label: "Install Cost / MW" },
+          { value: "~$310k", label: "Annual Gross Profit / MW" },
+          { value: "~18 mo", label: "Payback Period" },
+          { value: ">50%", label: "Project IRR (Phase 1)" },
+        ].map((u, i) => (
+          <div key={i} className="flex-1 bg-card/50 border border-border rounded-xl px-6 py-5 text-center">
+            <p className="text-5xl font-black text-accent">{u.value}</p>
+            <p className="text-lg text-foreground/80 uppercase tracking-widest mt-2 font-semibold">{u.label}</p>
+          </div>
+        ))}
+      </div>
+
+      {/* Current Revenue — 2 cards */}
+      <div className="flex gap-6 mb-10">
         {currentRevenue.map((c, i) => (
           <div key={i} className="flex-1 relative rounded-2xl overflow-hidden h-[180px]">
             <img
@@ -68,21 +85,6 @@ const Slide6 = () => (
               <h3 className="text-3xl font-black text-foreground text-shadow-hero leading-tight mb-2">{c.title}</h3>
               <p className="text-xl text-foreground/90 leading-snug text-shadow-sm">{c.desc}</p>
             </div>
-          </div>
-        ))}
-      </div>
-
-      {/* Unit Economics */}
-      <div className="flex gap-6 mb-10">
-        {[
-          { value: "~$450k", label: "Install Cost / MW" },
-          { value: "~$310k", label: "Annual Gross Profit / MW" },
-          { value: "~18 mo", label: "Payback Period" },
-          { value: ">50%", label: "Project IRR (Phase 1)" },
-        ].map((u, i) => (
-          <div key={i} className="flex-1 bg-card/50 border border-border rounded-xl px-6 py-5 text-center">
-            <p className="text-5xl font-black text-accent">{u.value}</p>
-            <p className="text-lg text-foreground/80 uppercase tracking-widest mt-2 font-semibold">{u.label}</p>
           </div>
         ))}
       </div>
