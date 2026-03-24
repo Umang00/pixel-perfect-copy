@@ -5,8 +5,8 @@ const metrics = [
   { value: ">$6M", label: "Total Revenue", color: "text-accent" },
   { value: "58%", label: "Ancillary Services Share", color: "text-slide-emerald" },
   { value: "229.5 GWh", label: "Grid Capacity Committed", color: "text-accent" },
-  { value: "26.6 GWh", label: "Real Energy Activation Deliveries", color: "text-slide-emerald" },
-  { value: "11,245", label: "mFRR Activations (SE1)", color: "text-accent" },
+  { value: "11,245", label: "mFRR Activations (SE1)", color: "text-slide-emerald" },
+  { value: "26.6 GWh", label: "Real Energy Activation Deliveries", color: "text-accent" },
   { value: "$712k", label: "Peak Mth Ancillary Rev (June 2025)", color: "text-slide-emerald" },
 ];
 
@@ -15,7 +15,8 @@ const Slide5 = () => (
     <div className="flex flex-col h-full p-24">
       <p className="text-accent uppercase tracking-[0.3em] text-xl font-bold mb-4 text-shadow-sm">Traction</p>
       <h2 className="text-7xl font-black text-foreground tracking-tight mb-10 text-shadow-hero">
-        Last 10 months. <span className="text-accent">Real</span> activations. <span className="text-accent">Real</span> revenue.
+        Last 10 months. <span className="text-accent">Real</span> activations. <span className="text-accent">Real</span>{" "}
+        revenue.
       </h2>
       <div className="grid grid-cols-3 gap-8 flex-1">
         {metrics.map((m, i) => (
