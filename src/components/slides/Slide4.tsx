@@ -45,11 +45,8 @@ const Slide4 = () => (
       {/* Site cards */}
       <div className="flex gap-6 mb-8">
         {sites.map((site, i) => (
-          <div key={i} className="flex-1 relative rounded-2xl overflow-hidden h-[400px]">
-            <img src={site.image} alt={site.name} className="absolute inset-0 w-full h-full object-cover blur-[12px] scale-110" />
-            <div className="absolute inset-0 bg-gradient-to-b from-black/85 via-black/65 to-black/75" />
-
-            <div className="relative z-10 p-10 flex flex-col h-full justify-between">
+          <div key={i} className="flex-1 bg-card/70 backdrop-blur border border-border rounded-2xl overflow-hidden h-[400px]">
+            <div className="p-10 flex flex-col h-full justify-between">
               <div>
                 <div className="flex items-center justify-between mb-4">
                   <div className="flex items-baseline gap-3">
