@@ -67,7 +67,7 @@ const Index = () => {
 
   const CurrentSlide = slides[current];
 
-  if (isPdfExport) {
+  if (isExportMode && params.get("all") === "1") {
     return (
       <div className="pdf-export bg-black">
         {slides.map((SlideComponent, index) => (
