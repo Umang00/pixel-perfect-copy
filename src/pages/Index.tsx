@@ -13,11 +13,17 @@ import Slide9 from "@/components/slides/Slide9";
 const slides = [Slide1, Slide2, Slide3, Slide4, Slide5, Slide6, Slide7, Slide8, Slide9];
 
 const Index = () => {
-  const [current, setCurrent] = useState(0);
+  const params = new URLSearchParams(window.location.search);
+  const isExportMode = params.get("export") === "1";
+  const requestedSlide = Number(params.get("slide") ?? "1");
+  const exportSlideIndex = Math.min(
+    slides.length - 1,
+    Math.max(0, Number.isFinite(requestedSlide) ? requestedSlide - 1 : 0),
+  );
+
+  const [current, setCurrent] = useState(isExportMode ? exportSlideIndex : 0);
   const containerRef = useRef<HTMLDivElement>(null);
   const [scale, setScale] = useState(1);
-  const scaledWidth = 1920 * scale;
-  const scaledHeight = 1080 * scale;
 
   const next = useCallback(() => setCurrent((c) => Math.min(c + 1, slides.length - 1)), []);
   const prev = useCallback(() => setCurrent((c) => Math.max(c - 1, 0)), []);
