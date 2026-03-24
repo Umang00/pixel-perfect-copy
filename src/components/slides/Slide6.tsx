@@ -102,9 +102,9 @@ const Slide6 = () => (
           { value: "~18 mo", label: "Payback Period" },
           { value: ">50%", label: "Project IRR (Phase 1)" },
         ].map((u, i) => (
-          <div key={i} className="flex-1 bg-card/50 border border-border rounded-xl px-6 py-5 text-center">
-            <p className="text-4xl font-black text-accent">{u.value}</p>
-            <p className="text-base text-foreground/80 uppercase tracking-widest mt-2 font-semibold">{u.label}</p>
+          <div key={i} className="flex-1 bg-card/50 border border-border rounded-xl px-6 py-6 text-center">
+            <p className="text-5xl font-black text-accent">{u.value}</p>
+            <p className="text-lg text-foreground/80 uppercase tracking-widest mt-2 font-semibold">{u.label}</p>
           </div>
         ))}
       </div>
