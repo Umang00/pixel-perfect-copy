@@ -37,8 +37,8 @@ const row2 = [
     role: "Head of Flexibility",
     points: [
       "MSc Renewable Energy, KTH",
-      "Master Thesis, Siemens Energy",
-      "Energy Systems · Smart Grids · VPP & PPA",
+      "Energy System Capacity Expansion and Dispatch Optimization",
+      "Smart Grids and VPP Expert",
     ],
   },
   {
@@ -85,7 +85,9 @@ const Slide7 = () => (
 
       {/* Row 1: 3 cards */}
       <div className="grid grid-cols-3 gap-5 mb-5 justify-center">
-        {row1.map((m, i) => <Card key={i} {...m} />)}
+        {row1.map((m, i) => (
+          <Card key={i} {...m} />
+        ))}
       </div>
 
       {/* Row 2: 2 cards centered */}
