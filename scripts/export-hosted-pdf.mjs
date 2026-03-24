@@ -12,6 +12,7 @@ const PAGE_WIDTH_IN = process.argv[4] || "16";
 const PAGE_HEIGHT_IN = process.argv[5] || "9";
 const SLIDE_COUNT = 9;
 const VIEWPORT = { width: 1920, height: 1080 };
+const DEVICE_SCALE_FACTOR = 2;
 const OUTPUT_DIR = path.join(ROOT_DIR, "dist", "exported-slides");
 const CHROME_PATH = "C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe";
 
@@ -136,7 +137,7 @@ async function main() {
     const page = await browser.newPage({
       viewport: VIEWPORT,
       screen: VIEWPORT,
-      deviceScaleFactor: 1,
+      deviceScaleFactor: DEVICE_SCALE_FACTOR,
     });
 
     await page.goto(TARGET_URL, { waitUntil: "domcontentloaded" });
