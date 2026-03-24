@@ -78,7 +78,7 @@ const Slide4 = () => (
       </div>
 
       {/* Key Highlights */}
-      <p className="text-foreground uppercase tracking-[0.3em] text-2xl font-bold mb-6 text-shadow-sm">
+      <p className="text-foreground uppercase tracking-[0.3em] text-3xl font-bold mb-6 mt-4 text-shadow-sm">
         Key Highlights
       </p>
       <div className="space-y-5 flex-1">
