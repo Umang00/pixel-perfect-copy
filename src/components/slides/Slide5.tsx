@@ -7,7 +7,7 @@ const metrics = [
   { value: "229.5 GWh", label: "Grid Capacity Committed", color: "text-accent" },
   { value: "11,245", label: "mFRR Activations (SE1)", color: "text-slide-emerald" },
   { value: "26.6 GWh", label: "Real Energy Activation Deliveries", color: "text-accent" },
-  { value: "$712k", label: "Peak Mth Ancillary Rev (June 2025)", color: "text-slide-emerald" },
+  { value: "$712k", label: "Peak Mth Rev (June 2025)", color: "text-slide-emerald" },
 ];
 
 const Slide5 = () => (

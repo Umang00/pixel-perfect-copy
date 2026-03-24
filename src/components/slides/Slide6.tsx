@@ -38,7 +38,7 @@ const upcomingRevenue = [
   },
   {
     title: "AI Automation Licensing",
-    desc: "Flexibility operators globally. SaaS & API access fees for automated bidding and fleet optimisation",
+    desc: "Access to global Energy operator market - SaaS & API access fees for autonomous bidding, control and asset optimisation capabilties",
     image: aiImg,
   },
 ];
