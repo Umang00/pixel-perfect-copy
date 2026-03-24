@@ -50,8 +50,8 @@ const Slide4 = () => (
       <div className="flex gap-6 mb-8">
         {sites.map((site, i) => (
           <div key={i} className="flex-1 relative rounded-2xl overflow-hidden h-[400px]">
-            <img src={site.image} alt={site.name} className="absolute inset-0 w-full h-full object-cover" />
-            <div className="absolute inset-0 bg-gradient-to-b from-black/70 via-black/40 to-black/70" />
+            <img src={site.image} alt={site.name} className="absolute inset-0 w-full h-full object-cover blur-[2px]" />
+            <div className="absolute inset-0 bg-gradient-to-b from-black/85 via-black/65 to-black/75" />
 
             <div className="relative z-10 p-10 flex flex-col h-full justify-between">
               <div>
