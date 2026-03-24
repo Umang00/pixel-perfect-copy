@@ -52,7 +52,7 @@ const Slide3 = () => (
             <img src={s.image} alt={s.title} className="absolute inset-0 w-full h-full object-cover blur-[2px]" />
             <div className="absolute inset-0 bg-gradient-to-b from-black/85 via-black/65 to-black/75" />
 
-            <div className="relative z-10 p-10 flex flex-col justify-center h-full">
+            <div className="relative z-10 p-10 flex flex-col h-full">
               <div className="flex items-baseline gap-4 mb-4">
                 <span className="text-accent text-2xl font-bold">{s.num}</span>
                 <h3 className="text-4xl font-black text-foreground text-shadow-hero leading-tight">{s.title}</h3>
