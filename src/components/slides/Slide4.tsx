@@ -8,7 +8,6 @@ const sites = [
     country: "Sweden",
     capacity: "12 MW",
     services: "FCR-D, mFRR",
-    image: bodenImg,
   },
   {
     name: "Utansjö",
@@ -16,7 +15,6 @@ const sites = [
     country: "Sweden",
     capacity: "2 MW",
     services: "mFRR, FFR",
-    image: utansjoImg,
   },
 ];
 
