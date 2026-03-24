@@ -1,7 +1,5 @@
 import SlideLayout from "../SlideLayout";
 import bgImg from "@/assets/slide4-bg-nordic-datacenter.jpg";
-import bodenImg from "@/assets/site-boden-generic.jpg";
-import utansjoImg from "@/assets/site-utansjo.jpg";
 
 const sites = [
   {
