@@ -36,7 +36,7 @@ const row2 = [
     name: "Giridhar Gandi",
     role: "Head of Flexibility",
     points: [
-      "MSc Renewable Energy, KTH",
+      "MSc Renewable Energy - EIT Innoenergy",
       "Energy System Capacity Expansion & Dispatch Optimization",
       "Smart Grids and VPP Expert",
     ],
