@@ -53,7 +53,7 @@ const Slide6 = () => (
       </h2>
 
       {/* Current Revenue — 2 cards */}
-      <p className="text-foreground uppercase tracking-widest text-2xl font-bold mb-4">Current — Our Asset Revenue</p>
+      <p className="text-foreground uppercase tracking-widest text-2xl font-bold mb-4">Today</p>
       <div className="flex gap-6 mb-6">
         {currentRevenue.map((c, i) => (
           <div key={i} className="flex-1 relative rounded-2xl overflow-hidden h-[180px]">
@@ -73,9 +73,7 @@ const Slide6 = () => (
       </div>
 
       {/* Upcoming Revenue — 3 cards */}
-      <p className="text-foreground uppercase tracking-widest text-2xl font-bold mb-4">
-        Upcoming — Client Revenue Streams
-      </p>
+      <p className="text-foreground uppercase tracking-widest text-2xl font-bold mb-4">Tomorrow</p>
       <div className="grid grid-cols-2 gap-6 mb-6">
         {upcomingRevenue.map((u, i) => (
           <div key={i} className="relative rounded-2xl overflow-hidden h-[180px]">
